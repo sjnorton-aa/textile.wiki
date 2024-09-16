@@ -1,3 +1,4 @@
+The following instructions are courtesy of the Textile Language Development Team at [https://textile-lang.com/](https://textile-lang.com/)
 
 ## Tables
 
